@@ -1,0 +1,54 @@
+[
+ {
+  "doc_id": "ND52-2024",
+  "short": "NĐ 52/2024",
+  "title": "Nghị định 52/2024/NĐ-CP quy định về thanh toán không dùng tiền mặt",
+  "doc_type": "decree",
+  "status": "in_force",
+  "effective_from": "2024-07-01",
+  "source_url": "",
+  "clean_file": "data/processed/ND52-2024.clean.txt",
+  "pending_amendment": {
+   "by": "Nghị định 436/2026/NĐ-CP",
+   "effective_from": "2027-03-01",
+   "articles": [
+    "3",
+    "5",
+    "6",
+    "8",
+    "12",
+    "14",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28"
+   ]
+  }
+ },
+ {
+  "doc_id": "TT40-2024-VBHN76",
+  "short": "TT 40/2024 (hợp nhất)",
+  "title": "Văn bản hợp nhất 76/VBHN-NHNN - Thông tư 40/2024/TT-NHNN về dịch vụ trung gian thanh toán",
+  "doc_type": "circular_consolidated",
+  "status": "in_force",
+  "effective_from": "2024-07-17",
+  "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/76-vbhn-nhnn.signed.pdf",
+  "clean_file": "data/processed/TT40-2024_VBHN76.clean.txt"
+ },
+ {
+  "doc_id": "ND436-2026",
+  "short": "NĐ 436/2026 (bản tin)",
+  "title": "Bản tin về Nghị định 436/2026/NĐ-CP sửa đổi Nghị định 52/2024/NĐ-CP",
+  "doc_type": "news_summary",
+  "status": "not_yet_in_force",
+  "effective_from": "2027-03-01",
+  "source_url": "",
+  "clean_file": "data/processed/ND436-2026_tin.clean.txt"
+ }
+]

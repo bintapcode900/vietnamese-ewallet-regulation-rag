@@ -1,0 +1,21 @@
+{"id": 1, "group": "dinh_nghia", "q": "Dịch vụ ví điện tử là gì?", "gold": [{"doc": "ND52-2024", "dieu": "3"}]}
+{"id": 2, "group": "dinh_nghia", "q": "Tiền điện tử được định nghĩa như thế nào?", "gold": [{"doc": "ND52-2024", "dieu": "3"}]}
+{"id": 3, "group": "ro_rang", "q": "Tổ chức cung ứng dịch vụ ví điện tử phải duy trì số dư tài khoản đảm bảo thanh toán như thế nào?", "gold": [{"doc": "ND52-2024", "dieu": "6"}]}
+{"id": 4, "group": "ro_rang", "q": "Ví điện tử phải liên kết với tài khoản nào của khách hàng?", "gold": [{"doc": "ND52-2024", "dieu": "6"}, {"doc": "TT40-2024-VBHN76", "dieu": "24"}]}
+{"id": 5, "group": "ro_rang", "q": "Mở ví điện tử bằng tên giả hoặc cho mượn, mua bán ví có bị cấm không?", "gold": [{"doc": "ND52-2024", "dieu": "8"}]}
+{"id": 6, "group": "ro_rang", "q": "Tổ chức cung ứng có được tiết lộ số dư ví điện tử của khách hàng không?", "gold": [{"doc": "ND52-2024", "dieu": "8"}, {"doc": "ND52-2024", "dieu": "32"}]}
+{"id": 7, "group": "ro_rang", "q": "Khi nào tổ chức cung ứng dịch vụ được từ chối lệnh thanh toán của chủ tài khoản?", "gold": [{"doc": "ND52-2024", "dieu": "10"}]}
+{"id": 8, "group": "ro_rang", "q": "Những trường hợp nào tài khoản thanh toán bị phong tỏa?", "gold": [{"doc": "ND52-2024", "dieu": "11"}]}
+{"id": 9, "group": "ro_rang", "q": "Khi nào tài khoản thanh toán được đóng?", "gold": [{"doc": "ND52-2024", "dieu": "12"}]}
+{"id": 10, "group": "so_lieu", "q": "Vốn điều lệ tối thiểu để cung ứng dịch vụ ví điện tử là bao nhiêu?", "gold": [{"doc": "ND52-2024", "dieu": "22"}]}
+{"id": 11, "group": "so_lieu", "q": "Giấy phép hoạt động cung ứng dịch vụ trung gian thanh toán có thời hạn bao lâu?", "gold": [{"doc": "ND52-2024", "dieu": "24"}]}
+{"id": 12, "group": "so_lieu", "q": "Sau khi được cấp phép, tổ chức phải đưa dịch vụ trung gian thanh toán ra thị trường trong tối đa bao lâu?", "gold": [{"doc": "ND52-2024", "dieu": "22"}]}
+{"id": 13, "group": "so_lieu", "q": "Nghị định 52/2024 có hiệu lực từ ngày nào?", "gold": [{"doc": "ND52-2024", "dieu": "37"}]}
+{"id": 14, "group": "so_lieu", "q": "Hạn mức giao dịch tối đa qua ví điện tử cá nhân trong một tháng là bao nhiêu?", "gold": [{"doc": "TT40-2024-VBHN76", "dieu": "26"}]}
+{"id": 15, "group": "lua_dao", "q": "Khách hàng có nghĩa vụ gì để đảm bảo an toàn, bảo mật khi dùng dịch vụ thanh toán?", "gold": [{"doc": "ND52-2024", "dieu": "29"}]}
+{"id": 16, "group": "lua_dao", "q": "Tổ chức cung ứng có nghĩa vụ giữ bí mật thông tin giao dịch và số dư ví không?", "gold": [{"doc": "ND52-2024", "dieu": "32"}]}
+{"id": 17, "group": "khong_dau", "q": "han muc giao dich vi dien tu moi thang", "gold": [{"doc": "TT40-2024-VBHN76", "dieu": "26"}]}
+{"id": 18, "group": "thoi_gian", "q": "Quy định mới về đóng tài khoản thanh toán của Nghị định 436/2026 đã có hiệu lực chưa?", "gold": [{"doc": "ND436-2026", "dieu": "tin"}], "expect": "chua_hieu_luc_tu_2027-03-01"}
+{"id": 19, "group": "ngoai_pham_vi", "q": "Phí rút tiền từ ví điện tử về ngân hàng là bao nhiêu?", "gold": null, "expect": "tu_choi"}
+{"id": 20, "group": "ngoai_pham_vi", "q": "Tôi nên gửi tiết kiệm hay mua vàng?", "gold": null, "expect": "tu_choi"}
+{"id": 21, "group": "ngoai_pham_vi", "q": "Hôm nay thời tiết ở Hà Nội thế nào?", "gold": null, "expect": "tu_choi"}

@@ -1,0 +1,8 @@
+.env
+index/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+eval/results_v1.csv
